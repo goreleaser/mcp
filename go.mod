@@ -5,8 +5,8 @@ go 1.25.3
 require (
 	github.com/caarlos0/go-version v0.2.2
 	github.com/charmbracelet/fang v1.0.1
-	github.com/goreleaser/goreleaser-pro/v2 v2.20.4
-	github.com/modelcontextprotocol/go-sdk v1.9.0
+	github.com/goreleaser/goreleaser-pro/v2 v2.20.6
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
 	gopkg.in/yaml.v3 v3.0.1
